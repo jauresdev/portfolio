@@ -88,7 +88,7 @@ export const projets = [
     technologies: ["PHP", "Laravel", "MySQL", "Tailwind CSS"],
     statut: "En ligne",
     type: "academic",
-    demo: "https://irsbac.com",
+    demo: "https://irsbac-gestion.free.je/admin/login",
     github: "",
     accent: "violet",
     initiales: "IR",
@@ -97,7 +97,7 @@ export const projets = [
     nom: "IliAuto",
     categorie: "Site web automobile",
     description:
-      "Site web de présentation d'une activité automobile : mise en valeur des véhicules et présentation des services proposés par le garage.",
+      "Site web de présentation d'une activité automobile : mise en valeur des véhicules et présentation des services proposés par un concessionnaire automobile ou un garagiste.",
     technologies: ["React", "Vite", "PHP", "MySQL"],
     statut: "En ligne",
     type: "client",
@@ -110,7 +110,7 @@ export const projets = [
     nom: "Biz&Troc",
     categorie: "Plateforme web",
     description:
-      "Développement d'une plateforme web autour de l'échange et de la mise en relation entre utilisateurs. Projet déployé et accessible en ligne.",
+      "Marketplace d'achat, de vente et d'échange d'objets qui ont encore de la valeur. Un seul but : donner une seconde vie aux objets. Projet déployé et accessible en ligne.",
     technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
     statut: "En ligne",
     type: "personal",
@@ -123,7 +123,7 @@ export const projets = [
     nom: "MecannoConnect",
     categorie: "Projet en développement",
     description:
-      "Projet web dans le domaine automobile, actuellement en cours de réalisation. La plateforme n'est pas encore déployée.",
+      "Plateforme de mise en relation entre automobilistes et garages. À terme, elle vise à bâtir un écosystème mécanique qui facilite la recherche d'un technicien professionnel. Pas encore déployée.",
     technologies: ["Développement web"],
     statut: "En développement",
     type: "personal",
@@ -131,5 +131,46 @@ export const projets = [
     github: "",
     accent: "green",
     initiales: "MC",
+  },
+]
+
+// Étapes d'avancement d'un projet à venir (index utilisé par "etape" ci-dessous).
+export const etapes = ["Idée", "Spécifications", "Conception", "Développement", "Lancement"]
+
+// Feuille de route : projets planifiés, classés par échéance.
+// "etape" = étape actuelle (0 à 4) — modifiez-la au fil de l'avancement.
+export const projetsAVenir = [
+  {
+    nom: "DataViz Express",
+    categorie: "Analyse & visualisation de données",
+    description:
+      "Application web pour importer des fichiers CSV/Excel et obtenir en quelques secondes des synthèses visuelles et des indicateurs clés, sans écrire de code.",
+    technologies: ["Python", "Pandas", "FastAPI", "React", "Recharts"],
+    horizon: "T1 2027",
+    etape: 1,
+    accent: "cyan",
+    initiales: "DV",
+  },
+  {
+    nom: "Prix alimentaires au Bénin",
+    categorie: "Analyse de données",
+    description:
+      "Analyse de l'évolution des prix des produits alimentaires au Bénin : collecte et nettoyage des données, étude des tendances dans le temps et visualisations pour mieux comprendre les variations de prix.",
+    technologies: ["Python", "Pandas", "NumPy", "Visualisation de données"],
+    horizon: "T2 2027",
+    etape: 2,
+    accent: "violet",
+    initiales: "PA",
+  },
+  {
+    nom: "AutoCare Digital",
+    categorie: "Service web & mobile automobile",
+    description:
+      "Carnet d'entretien numérique avec rappels d'échéances et suivi des réparations. Il complète l'écosystème IliAuto et MecannoConnect.",
+    technologies: ["React (PWA)", "Node.js", "MySQL", "API REST"],
+    horizon: "T3 2027",
+    etape: 0,
+    accent: "orange",
+    initiales: "AD",
   },
 ]

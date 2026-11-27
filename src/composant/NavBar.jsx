@@ -8,6 +8,7 @@ const liens = [
   { nom: 'À propos', id: 'apropos' },
   { nom: 'Compétences', id: 'competences' },
   { nom: 'Projets', id: 'projets' },
+  { nom: 'À venir', id: 'a-venir' },
   { nom: 'Contact', id: 'contact' },
 ]
 const ids = liens.map((l) => l.id)

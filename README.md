@@ -25,7 +25,11 @@ npm run preview
 
 ## Projets présentés
 
-- IRSBAC : https://irsbac.com
+- IRSBAC : https://irsbac-gestion.free.je
 - IliAuto : https://iliauto.site.je/
 - Biz&Troc : https://bizztroc.pythonanywhere.com
 - MecannoConnect : projet en développement, non encore déployé.
+
+## Projets à venir
+
+La section « Projets à venir » (feuille de route) est alimentée par `projetsAVenir` dans `src/data.js`. Pour faire avancer un projet, modifiez simplement son champ `etape` (0 = Idée … 4 = Lancement) ; quand il est en ligne, déplacez-le dans `projets`.
