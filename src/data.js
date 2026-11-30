@@ -102,7 +102,7 @@ export const projets = [
     statut: "En ligne",
     type: "client",
     demo: "https://iliauto.site.je/",
-    github: "",
+    github: "https://github.com/jauresdev/iliauto",
     accent: "cyan",
     initiales: "IA",
   },
@@ -128,10 +128,23 @@ export const projets = [
     statut: "En développement",
     type: "personal",
     demo: "",
-    github: "",
+    github: "https://github.com/jauresdev/mecanoConnect",
     accent: "green",
     initiales: "MC",
   },
+  {
+    nom: "Autowebsolutions",
+    categorie: "Portfolio commercial",
+    description:
+      "La plateforme présente des offres de services web pour les professionnels de l'automobile. Elle met en avant des offres de conception de site vitrines afin d'assurer la présence en ligne des concessionnaires et garagistes.",
+    technologies: ["HTML", "CSS", "JavaScript", "Tailwind CSS","React"],
+    statut: "En ligne",
+    type: "personal",
+    demo: "https://autowebsolution.vercel.app",
+    github: "https://github.com/jauresdev/autowebsolution",
+    accent: "cyan",
+    initiales: "AS",
+  }
 ]
 
 // Étapes d'avancement d'un projet à venir (index utilisé par "etape" ci-dessous).
